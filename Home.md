@@ -1,6 +1,1 @@
-Welcome to AdvComputerPro24!
-#Command Line Hangman
-
-images
-
-Source Code
+Welcome to the AdvComputerPro24 wiki!
